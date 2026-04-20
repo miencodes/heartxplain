@@ -1,0 +1,21 @@
+[
+  "age",
+  "gender",
+  "height",
+  "weight",
+  "ap_hi",
+  "ap_lo",
+  "cholesterol",
+  "gluc",
+  "smoke",
+  "alco",
+  "active",
+  "bmi",
+  "pulse_pressure",
+  "map",
+  "bp_ratio",
+  "htn_stage",
+  "age_bmi",
+  "chol_gluc",
+  "bmi_cat"
+]

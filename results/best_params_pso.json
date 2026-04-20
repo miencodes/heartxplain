@@ -1,0 +1,15 @@
+{
+  "n_estimators": 1000,
+  "max_depth": 7,
+  "learning_rate": 0.007341993802919258,
+  "subsample": 1.0,
+  "colsample_bytree": 0.5584567607350616,
+  "min_child_weight": 7,
+  "gamma": 0.9678110364470107,
+  "reg_alpha": 9.967394900984017,
+  "reg_lambda": 9.967394900984017,
+  "scale_pos_weight": 1.5,
+  "eval_metric": "logloss",
+  "verbosity": 0,
+  "n_jobs": -1
+}

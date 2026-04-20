@@ -1,0 +1,68 @@
+======================================================================
+  XGBoost Heart Disease AI Agent — Full Metrics Report
+======================================================================
+
+Dataset         : my_cardio_combined_cleaned.csv
+Rows            : 69105
+Features (final): 19
+Train/Test split: 80/20%
+Optuna trials   : 100
+CV Folds        : 5
+Recall floor    : 0.8
+Optimal thresh  : 0.4788
+
+------------------------------------------------------------
+  Baseline XGBoost
+------------------------------------------------------------
+  Accuracy    : 0.7277
+  Recall      : 0.6841
+  Precision   : 0.7441
+  F1-Score    : 0.7128
+  Specificity : 0.7702
+  AUC-ROC     : 0.7903
+  PR-AUC      : 0.7712
+  Brier Score : 0.1858
+  TP=4672  TN=5385  FP=1607  FN=2157
+
+------------------------------------------------------------
+  Tuned XGBoost (thresh=0.479)
+------------------------------------------------------------
+  Accuracy    : 0.6999
+  Recall      : 0.8312
+  Precision   : 0.6547
+  F1-Score    : 0.7324
+  Specificity : 0.5718
+  AUC-ROC     : 0.7928
+  PR-AUC      : 0.7776
+  Brier Score : 0.1969
+  TP=5676  TN=3998  FP=2994  FN=1153
+
+
+======================================================================
+  Best Hyperparameters (Loaded)
+======================================================================
+  n_estimators             : 270
+  max_depth                : 4
+  learning_rate            : 0.005313460127560902
+  subsample                : 0.6547403802013892
+  colsample_bytree         : 0.6103019719568978
+  min_child_weight         : 6
+  gamma                    : 0.9670639650336894
+  reg_alpha                : 5.471012109952832
+  reg_lambda               : 3.2235908312789964e-07
+  scale_pos_weight         : 1.498679080731919
+  eval_metric              : logloss
+  verbosity                : 0
+  random_state             : 42
+
+======================================================================
+  Classification Report — Tuned Model
+======================================================================
+              precision    recall  f1-score   support
+
+  No Disease       0.78      0.57      0.66      6992
+     Disease       0.65      0.83      0.73      6829
+
+    accuracy                           0.70     13821
+   macro avg       0.72      0.70      0.70     13821
+weighted avg       0.72      0.70      0.70     13821

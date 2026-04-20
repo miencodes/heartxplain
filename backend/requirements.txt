@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+pandas>=2.0.0
+numpy>=1.26.0,<2.0.0
+scikit-learn>=1.3.0
+xgboost>=2.0.0
+shap>=0.43.0
+lime>=0.2.0.1
+joblib
+matplotlib>=3.8.0
+python-multipart
+google-generativeai
+python-dotenv
+numba>=0.59.0
+llvmlite>=0.42.0

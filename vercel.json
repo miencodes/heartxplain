@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "backend/main.py",
+      "use": "@vercel/python",
+      "config": { "maxLambdaSize": "250mb", "runtime": "python3.9" }
+    },
+    {
+      "src": "frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": { "distDir": "dist" }
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "backend/main.py"
+    },
+    {
+      "source": "/(assets|logoXplain.png|favicon.ico)",
+      "destination": "frontend/dist/$1"
+    },
+    {
+      "source": "/((?!api/).*)",
+      "destination": "frontend/dist/index.html"
+    }
+  ]
+}
